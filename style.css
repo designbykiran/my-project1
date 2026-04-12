@@ -478,7 +478,6 @@ footer{
 }
 footer h2{
     color: #fff;
-    margin-bottom: 0.2em;
     font-size: 50px;
 }
 .footer-col{
@@ -543,7 +542,7 @@ header{
 }
 #btn{
     padding: 0.2em;
-    width: 70%;
+    width: 20%;
 }
 nav ul {
     position: absolute;
@@ -595,7 +594,6 @@ nav ul.active {
     margin-top: 1em;
   }
   .discover {
-        width: 100%;
         justify-content: space-between;
     }
 
